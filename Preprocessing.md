@@ -6,7 +6,12 @@
 
 Donc pas de cropping pour nos données
 
-* image spacing (physical size of voxels)
+### image spacing (physical size of voxels)
+
+'original_spacing':array([0.66666669, 0.6875    , 0.6875    ])
+
+Comment il récupère ces données ?
+
 * modalities (read from metadata) -> [LINK](https://github.com/nntrongnghia/TDSI21-Shoulder-Muscle-Segmentation/blob/273f02f1b0beefb28a7f295b938564c40a1ecf4b/nnunet/experiment_planning/nnUNet_plan_and_preprocess.py#L138)
 * number of classes for all images
 * total number of training cases
