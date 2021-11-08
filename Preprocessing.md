@@ -1,6 +1,6 @@
 1. crop training cases to their non-zero region
 2. extract dataset fingerprint
-* * image-size (number of voxel per spatial dimension) before and after cropping
+2.1. image-size (number of voxel per spatial dimension) before and after cropping
 * * image spacing (physical size of voxels)
 * * modalities (read from metadata)
 * * number of classes for all images
