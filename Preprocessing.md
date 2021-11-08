@@ -1,6 +1,10 @@
 ## crop training cases to their non-zero region
 ## extract dataset fingerprint
-* image-size (number of voxel per spatial dimension) before and after cropping
+### image-size (number of voxel per spatial dimension) before and after cropping
+
+'original_size_of_raw_data':array([180, 384, 384])
+'size_after_cropping':(180, 384, 384)
+
 * image spacing (physical size of voxels)
 * modalities (read from metadata) -> [LINK](https://github.com/nntrongnghia/TDSI21-Shoulder-Muscle-Segmentation/blob/273f02f1b0beefb28a7f295b938564c40a1ecf4b/nnunet/experiment_planning/nnUNet_plan_and_preprocess.py#L138)
 * number of classes for all images
