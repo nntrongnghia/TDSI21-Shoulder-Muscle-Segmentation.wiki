@@ -1,0 +1,27 @@
+# General steps
+1. Crop image w.r.t. non-zero region
+2. Analyze dataset
+3. Plan 2D/3D experiments
+4. Preprocess (optional, enable by default)
+
+# Analyze dataset
+- Get size and spacing
+    - image-size (number of voxel per spatial dimension) before and after cropping
+    'original_size_of_raw_data':array([180, 384, 384]) ----->  'size_after_cropping':(180, 384, 384).
+    So, there is no cropping in our case (TDSI21-ShoulderMuscle)
+    - image spacing (physical size of voxels)
+    'original_spacing':array([0.66666669, 0.6875    , 0.6875    ])
+    How can they get this information ?
+
+- Get classes
+- Get modalities (read from metadata) -> [LINK](https://github.com/nntrongnghia/TDSI21-Shoulder-Muscle-Segmentation/blob/273f02f1b0beefb28a7f295b938564c40a1ecf4b/nnunet/experiment_planning/nnUNet_plan_and_preprocess.py#L138)
+- No collect_intensity_properties because our data is not CT modality.
+- Save data properties in a pickle file
+
+# Plan 2D/3D experiments
+- TODO 3D `nnunet/experiment_planning/experiment_planner_baseline_3DUNet.py:plan_experiment`
+- TODO 2D `nnunet/experiment_planning/experiment_planner_baseline_2DUNet.py:plan_experiment`
+
+# Preprocess
+- TODO 3D and 2D have the same preprocessing `nnunet/experiment_planning/experiment_planner_baseline_3DUNet.py:run_preprocessing`
+
