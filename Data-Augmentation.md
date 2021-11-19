@@ -1,4 +1,4 @@
-# Default 3D augmentation params:
+# Default 3D augmentation params
 ```
 default_3D_augmentation_params = {
     "selected_data_channels": None,
@@ -58,7 +58,7 @@ default_3D_augmentation_params = {
 }
 ```
 
-# Default 3D augmentation params:
+# Default 2D augmentation params
 The same as 3D augmentation with some minor changes:
 ```
 default_2D_augmentation_params = deepcopy(default_3D_augmentation_params)
