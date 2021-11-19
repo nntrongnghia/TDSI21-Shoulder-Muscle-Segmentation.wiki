@@ -24,5 +24,5 @@ Almost the same as 3D augmentation with some minor changes.
 - No rotation of y, z axes
 
 # Dummy 2D augmentation
-Used only in 3D augmentation, 3D data are converted to 2D, then converted back to 3D after some spatial transforms.
+Used only in 3D augmentation, 3D data are converted to 2D, applied some 2D augmentations then converted back to 3D.
 
