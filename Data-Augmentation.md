@@ -1,10 +1,19 @@
-For more details, check `training/data_augmentation/default_data_augmentation.py` and `training/network_training/nnUNetTrainerV2.py`
+For more details, check out:
+- `training/data_augmentation/default_data_augmentation.py`
+- `training/network_training/nnUNetTrainerV2.py`
+- `training/data_augmentation/data_augmentation_moreDA.py`
 
 # Default 3D augmentation params
 - Rotation x, y, z: (-30 degree, +30 degree)
 - Scaling: (0.7, 1.4)
 - Gamma: (0.7, 1.5)
 - Mirror
+- Gaussian noise
+- Gaussian blur
+- Brightness
+- Contrast
+- Low resolution simulation
+
 - Dummy 2D aug: depends on the plans from `plan_and_preprocess` command
 - No elastic deformation
 - No random crop
