@@ -1,0 +1,1 @@
+This command run 5 models (5 folds) and then calculate the mean of softmax values, then the segmentation from this mean value.
