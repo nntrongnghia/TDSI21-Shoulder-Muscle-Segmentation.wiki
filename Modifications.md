@@ -1,2 +1,2 @@
-Early stopping
-RMS_prop
+* Early stopping
+* RMS_prop
