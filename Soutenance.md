@@ -8,4 +8,4 @@ Montrer les courbes de loss, montrer les métrics + avoir un retard critique des
 
 
 RAPPORT 4 pages max
-faire un notebook pour pouvoir refaire la chaine -> load notre model, inférence, évaluer le modèle, afficher les métrics et si on a le temps entrainement aussi avec conversion des données dans le bon format d'abord
+faire un notebook pour pouvoir refaire la chaine -> load notre model, inférence, évaluer le modèle, afficher les métrics et un deuxième notebook entrainement aussi avec conversion des données dans le bon format d'abord
