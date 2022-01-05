@@ -2,6 +2,6 @@
 
 INTRO - c'est quoi le sujet ? pk on m'a demandé de faire ça (quelles sont les difficultés du domaine ? pk on utilise nnUnet ? -> pas assez de donner, déployer des réseaux 3D c'est difficile car il y a besoin de bcp de mémoire donc des astuces sont mises en place -> nnUNet)
 
-Comment ça tourne en 3D -> quelles sont les VALEURS du nombre de réseau, le nombre de batches, stratégie en inférence, le nombre de réseau...
+Comment ça tourne en 3D -> quelles sont les VALEURS du nombre de réseau, le nombre de batches, stratégie en inférence, le nombre de réseau... (quelles sont les optimisations faites ?)
 
 Montrer les courbes de loss, montrer les métrics + avoir un retard critique dessus
