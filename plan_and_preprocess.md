@@ -16,7 +16,7 @@
 - Get classes
 - Get modalities (read from metadata) -> [LINK](https://github.com/nntrongnghia/TDSI21-Shoulder-Muscle-Segmentation/blob/273f02f1b0beefb28a7f295b938564c40a1ecf4b/nnunet/experiment_planning/nnUNet_plan_and_preprocess.py#L138)
 - No collect_intensity_properties because our data is not CT modality.
-- Save data properties in a pickle file
+- Save data properties in a pickle file -> https://stackoverflow.com/questions/24906126/how-to-unpack-pkl-file
 
 # Plan 2D/3D experiments
 - TODO 3D `nnunet/experiment_planning/experiment_planner_baseline_3DUNet.py:plan_experiment`
