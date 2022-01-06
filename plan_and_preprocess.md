@@ -1,7 +1,7 @@
 # General steps
 1. Crop image w.r.t. non-zero region
 2. Analyze dataset
-3. Plan 2D/3D experiments
+3. Plan 2D/3D experiments -> https://github.com/MIC-DKFZ/nnUNet/blob/master/documentation/tutorials/edit_plans_files.md
 4. Preprocess (optional, enable by default)
 
 # Analyze dataset
