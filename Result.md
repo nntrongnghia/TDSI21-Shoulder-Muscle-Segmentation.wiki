@@ -3,7 +3,7 @@
 Each model is trained with 5 folds.
 Here are the dimensions of our nIfTI images : 
 
-| Image dimensions | 384   | 384   | 180   |
+| Image dimensions | 384 px  | 384 px  | 180 px  |
 |--------------|-------|-------|-------|
 | Image spacing | 0.6875 mm   |  0.6875 mm    |  0.6875 mm    |
 
