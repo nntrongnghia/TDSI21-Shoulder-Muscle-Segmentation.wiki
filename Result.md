@@ -9,6 +9,7 @@ Here are the dimensions of our nIfTI images :
 
 We are working with isotropic voxel dimensions
 
+The different metrics are calculated using a tool coming along the nnUNet framework based upon medpy.
 
 ## Mean dice per class
 
