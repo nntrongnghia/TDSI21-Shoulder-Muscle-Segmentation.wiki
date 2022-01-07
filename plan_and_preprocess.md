@@ -45,7 +45,7 @@
 | original_spacing | array([0.6875    , 0.66666669, 0.6875    ])|
 | pool_op_kernel_sizes |    [[2, 2, 2], [2, 2, 2], [2, 2, 2], [2, 2, 2], [2, 1, 2]]|
 | conv_kernel_sizes | [[3, 3, 3], [3, 3, 3], [3, 3, 3], [3, 3, 3], [3, 3, 3], [3, 3, 3]]|
-| do_dummy_2D_data_aug |    False |
+| do_dummy_2D_data_aug |    True |
 
 #-Plan 3D stage 1
 | Preprocessing   |   Value |
@@ -58,7 +58,7 @@
 | original_spacing | array([0.6875    , 0.66666669, 0.6875    ])|
 | pool_op_kernel_sizes |    [[2, 2, 2], [2, 2, 2], [2, 2, 2], [2, 2, 2], [2, 1, 2]]|
 | conv_kernel_sizes | [[3, 3, 3], [3, 3, 3], [3, 3, 3], [3, 3, 3], [3, 3, 3], [3, 3, 3]]|
-| do_dummy_2D_data_aug |    False |
+| do_dummy_2D_data_aug |    True |
 
 
 
