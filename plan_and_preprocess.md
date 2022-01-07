@@ -19,7 +19,7 @@
 - Save data properties in a pickle file -> https://stackoverflow.com/questions/24906126/how-to-unpack-pkl-file
 
 
-#- Plan 2D:
+# - Plan 2D:
 
 | Preprocessing   |   Value |
 |----------|:-------------:|
@@ -33,7 +33,7 @@
 | conv_kernel_sizes | [[3, 3], [3, 3], [3, 3], [3, 3], [3, 3], [3, 3], [3, 3]]|
 | do_dummy_2D_data_aug |    False |
 
-#-Plan 3D stage 0
+# -Plan 3D stage 0
 | Preprocessing   |   Value |
 |----------|:-------------:|
 | batch_size | 2 |
@@ -46,7 +46,7 @@
 | conv_kernel_sizes | [[3, 3, 3], [3, 3, 3], [3, 3, 3], [3, 3, 3], [3, 3, 3], [3, 3, 3]]|
 | do_dummy_2D_data_aug |    True |
 
-#-Plan 3D stage 1
+# -Plan 3D stage 1
 | Preprocessing   |   Value |
 |----------|:-------------:|
 | batch_size | 2 |
