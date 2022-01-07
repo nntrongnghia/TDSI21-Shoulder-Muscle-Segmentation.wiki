@@ -20,7 +20,7 @@
 
 # Plan 2D/3D experiments
 - TODO 3D `nnunet/experiment_planning/experiment_planner_baseline_3DUNet.py:plan_experiment`
-- Plan 2D:
+#- Plan 2D:
 
 | Preprocessing   |   Value |
 |----------|:-------------:|
@@ -33,6 +33,33 @@
 | pool_op_kernel_sizes |    [[2, 2], [2, 2], [2, 2], [2, 2], [2, 2], [1, 2]]|
 | conv_kernel_sizes | [[3, 3], [3, 3], [3, 3], [3, 3], [3, 3], [3, 3], [3, 3]]|
 | do_dummy_2D_data_aug |    False |
+
+#-Plan 3D stage 0
+| Preprocessing   |   Value |
+|----------|:-------------:|
+| batch_size | 2 |
+| num_pool_per_axis |   [5, 4, 5] |
+| patch_size | array([192,  80, 160])|
+| median_patient_size_in_voxels|    array([274, 128, 274] |
+| current_spacing |    array([0.96427168, 0.93505135, 0.96427168]) |
+| original_spacing | array([0.6875    , 0.66666669, 0.6875    ])|
+| pool_op_kernel_sizes |    [[2, 2, 2], [2, 2, 2], [2, 2, 2], [2, 2, 2], [2, 1, 2]]|
+| conv_kernel_sizes | [[3, 3, 3], [3, 3, 3], [3, 3, 3], [3, 3, 3], [3, 3, 3], [3, 3, 3]]|
+| do_dummy_2D_data_aug |    False |
+
+#-Plan 3D stage 0s1
+| Preprocessing   |   Value |
+|----------|:-------------:|
+| batch_size | 2 |
+| num_pool_per_axis |   [5, 4, 5] |
+| patch_size | array([192,  80, 160])|
+| median_patient_size_in_voxels|    array([384, 180, 384]) |
+| current_spacing |    array([0.6875    , 0.66666669, 0.6875    ] |
+| original_spacing | array([0.6875    , 0.66666669, 0.6875    ])|
+| pool_op_kernel_sizes |    [[2, 2, 2], [2, 2, 2], [2, 2, 2], [2, 2, 2], [2, 1, 2]]|
+| conv_kernel_sizes | [[3, 3, 3], [3, 3, 3], [3, 3, 3], [3, 3, 3], [3, 3, 3], [3, 3, 3]]|
+| do_dummy_2D_data_aug |    / |
+
 
 
 # Preprocess
