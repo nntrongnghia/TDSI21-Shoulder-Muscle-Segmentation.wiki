@@ -18,8 +18,7 @@
 - No collect_intensity_properties because our data is not CT modality.
 - Save data properties in a pickle file -> https://stackoverflow.com/questions/24906126/how-to-unpack-pkl-file
 
-# Plan 2D/3D experiments
-- TODO 3D `nnunet/experiment_planning/experiment_planner_baseline_3DUNet.py:plan_experiment`
+
 #- Plan 2D:
 
 | Preprocessing   |   Value |
