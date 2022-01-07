@@ -28,7 +28,6 @@
 | num_pool_per_axis |    [5, 6] |
 | patch_size | array([192, 384])|
 | median_patient_size_in_voxels|    array([384, 180, 384]) |
-| patch_size | array([192, 384])|
 | current_spacing |    array([0.6875    , 0.66666669, 0.6875    ]) |
 | original_spacing | array([0.6875    , 0.66666669, 0.6875    ])|
 | pool_op_kernel_sizes |    [[2, 2], [2, 2], [2, 2], [2, 2], [2, 2], [1, 2]]|
