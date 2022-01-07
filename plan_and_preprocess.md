@@ -20,7 +20,8 @@
 
 # Plan 2D/3D experiments
 - TODO 3D `nnunet/experiment_planning/experiment_planner_baseline_3DUNet.py:plan_experiment`
-- TODO 2D `nnunet/experiment_planning/experiment_planner_baseline_2DUNet.py:plan_experiment`
+- Plan 2D:
+{'batch_size': 44, 'num_pool_per_axis': [5, 6], 'patch_size': array([192, 384]), 'median_patient_size_in_voxels': array([384, 180, 384]), 'current_spacing': array([0.6875    , 0.66666669, 0.6875    ]), 'original_spacing': array([0.6875    , 0.66666669, 0.6875    ]), 'pool_op_kernel_sizes': [[2, 2], [2, 2], [2, 2], [2, 2], [2, 2], [1, 2]], 'conv_kernel_sizes': [[3, 3], [3, 3], [3, 3], [3, 3], [3, 3], [3, 3], [3, 3]], 'do_dummy_2D_data_aug': False}
 
 # Preprocess
 - TODO 3D and 2D have the same preprocessing `nnunet/experiment_planning/experiment_planner_baseline_3DUNet.py:run_preprocessing`
