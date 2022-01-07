@@ -47,7 +47,7 @@
 | conv_kernel_sizes | [[3, 3, 3], [3, 3, 3], [3, 3, 3], [3, 3, 3], [3, 3, 3], [3, 3, 3]]|
 | do_dummy_2D_data_aug |    False |
 
-#-Plan 3D stage 0s1
+#-Plan 3D stage 1
 | Preprocessing   |   Value |
 |----------|:-------------:|
 | batch_size | 2 |
