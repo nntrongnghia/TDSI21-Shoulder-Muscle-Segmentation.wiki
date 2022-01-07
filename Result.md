@@ -20,7 +20,7 @@ The different metrics are calculated using a tool coming along the nnUNet framew
 | 2D           | 0.909 | 0.887 | 0.881 | 0.705 | 0.924 |
 | Ensemble ... |       |       |       |       |       |
 
-## Hausdorff Distance [mm ?] (100 and 95 percentile) per class
+## Hausdorff Distance [mm ] (100 and 95 percentile) per class -> use voxel spacing and 3D image 
 
 | Model - Class | 1     | 2     | 3     | 4     | 5     |
 |--------------|-------|-------|-------|-------|-------|
