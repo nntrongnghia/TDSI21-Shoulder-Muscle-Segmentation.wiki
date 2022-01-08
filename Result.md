@@ -1,7 +1,7 @@
-# Baseline (nnUNet default)
+# Notes
 
 Each model is trained with 5 folds.
-Here are the dimensions of our nIfTI images : 
+Here are the dimensions of our NIfTI images : 
 
 | Image dimensions | 384 px  | 384 px  | 180 px  |
 |--------------|-------|-------|-------|
@@ -11,7 +11,9 @@ We are working with isotropic voxel dimensions
 
 The different metrics are calculated using a tool coming along the nnUNet framework based upon medpy.
 
-## Mean dice per class
+## Test evaluation
+
+- Each cell contains 4 metrics: Dice score | Hausdorff Distance | Hausdorff Distance 95 percentile | Average Symmetric Surface Distance
 
 | Model - Class | 1     | 2     | 3     | 4     | 5     |
 |--------------|-------|-------|-------|-------|-------|
@@ -24,7 +26,7 @@ The different metrics are calculated using a tool coming along the nnUNet framew
 
 | Model - Class | 1     | 2     | 3     | 4     | 5     |
 |--------------|-------|-------|-------|-------|-------|
-| 3D cascade   | 11.35 / 2.56 | 9.64 / 3.39 | 14.41 / 4.08 | 11.78 / 5.94 | 14.85 / 2.31 |
+| 3D cascade   | 11.35 \| 2.56 | 9.64 / 3.39 | 14.41 / 4.08 | 11.78 / 5.94 | 14.85 / 2.31 |
 | 3D fullres   |       |       |       |       |       |
 | 2D           | 11.19 / 3.00 | 11.00 / 2.97| 21.60 / 5.06  | 14.68 / 8.11  | 21.34 / 3.41 |
 | Ensemble ... |       |       |       |       |       |
