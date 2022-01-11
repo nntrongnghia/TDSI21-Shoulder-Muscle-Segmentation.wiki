@@ -12,18 +12,23 @@ faire un notebook pour pouvoir refaire la chaine -> load notre model, inférence
 
 
 Plan :
-1. Introduction : Expliquer le contexte  et les objectifs du projet
+1. Introduction : Expliquer le contexte  et les objectifs du projet (Guillaume)
+
 2. Méthodes : 
-- UNet 2D et 3D
-- UNet 3D cascade
-- TransUNet 2D et 3D
-- Preprocessing
-- Postprocessing
-- Data augmentation
-3. Inference et évaluation
-- Comment l'inférence est effectué ?
+- UNet 2D et 3D (Guillaume)
+- UNet 3D cascade (Nghia)
+- TransUNet 2D et 3D (Nghia)
+- Preprocessing (Clément)
+- Postprocessing (Clément)
+- Data augmentation (Clément)
+
+3. Inference et évaluation (Nghia)
+- Comment l'inférence est effectué ? (data aug on the fly ?)
 - Les métrics d'évaluation (Dice, HD, ASSD)
+
 4. Expériences et résultats
-- Training, cross validation, ensembles
-- Sous-partie : RMSprop, résultat, comments
-5. Conclusion
+- cross validation, résultats, comments (Guillaume)
+- Sous-partie : RMSprop, résultat, comments (Clément)
+
+5. Conclusion (Clément - Guillaume)
+Bibliographieeeeeeeeeeeeeeeeeeeeeeee
