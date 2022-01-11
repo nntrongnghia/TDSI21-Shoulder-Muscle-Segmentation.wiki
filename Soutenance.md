@@ -9,3 +9,17 @@ Montrer les courbes de loss, montrer les métrics + avoir un retard critique des
 
 RAPPORT 4 pages max latex (overleaf)
 faire un notebook pour pouvoir refaire la chaine -> load notre model, inférence, évaluer le modèle, afficher les métrics et un deuxième notebook entrainement aussi avec conversion des données dans le bon format d'abord
+
+
+Plan :
+1. Introduction : Expliquer le contexte  et les objectifs du projet
+2. Méthodes : 
+- UNet 2D et 3D
+- UNet 3D cascade
+- TransUNet 2D et 3D
+- Preprocessing
+- Postprocessing
+- Data augmentation
+3. Inference et évaluation
+4. Expériences et résultats
+5. Conclusion
