@@ -20,6 +20,7 @@ Plan :
 - Preprocessing
 - Postprocessing
 - Data augmentation
+3. Training (à voir si on a la place)
 3. Inference et évaluation
 - Comment l'inférence est effectué ?
 - Les métrics d'évaluation (Dice, HD, ASSD)
