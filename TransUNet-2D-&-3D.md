@@ -26,4 +26,5 @@ nnUNet_predict -i INPUT_IMAGE_DIR -o OUTPUT_INFERENCE_DIR -m TransUNet3D --save_
 
 # Evaluate
 ```
+nnUNet_evaluate_folder -ref TARGET_IMAGE_DIR -pred PREDICTION_DIR -l L [Class number like 1 2 3 4 5]
 ```
