@@ -2,6 +2,8 @@
 
 ## Post processing 2d
 
+Un post processing pour l'ensemble des folds
+
 Un post processing différent pour chaque Fold. 
 **keeps only the largest connected region for each class in an image**
 
