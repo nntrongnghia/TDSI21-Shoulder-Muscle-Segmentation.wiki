@@ -11,8 +11,9 @@
 # Training
 - Train 1 fold:
 ```
-nnUNet_train TransUNet3D TransUNetTrainer TASK_NAME FOLD
+nnUNet_train MODEL TransUNetTrainer TASK_NAME FOLD
 ```
+MODEL could be TransUNet2D or TransUNet3D
 
 - After training all 5 folds, we need to determine the postprocessing of ensemble of these 5 folds:
 ```
