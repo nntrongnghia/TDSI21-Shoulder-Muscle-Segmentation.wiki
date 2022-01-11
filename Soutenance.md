@@ -21,5 +21,7 @@ Plan :
 - Postprocessing
 - Data augmentation
 3. Inference et évaluation
+- Comment l'inférence est effectué ?
+- Les métrics d'évaluation (Dice, HD, ASSD)
 4. Expériences et résultats
 5. Conclusion
