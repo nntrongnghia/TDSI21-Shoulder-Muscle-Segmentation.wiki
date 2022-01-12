@@ -62,8 +62,7 @@
 
 
 ## Preprocess
-- TODO 3D and 2D have the same preprocessing `nnunet/experiment_planning/experiment_planner_baseline_3DUNet.py:run_preprocessing`
--Image resampling : If anisotropic, in-plane with third-order spline else out-of-plane with nearest neighbor
+-Image resampling : If anisotropic, in-plane with third-order spline
 
 Otherwise, third-order spline
 
