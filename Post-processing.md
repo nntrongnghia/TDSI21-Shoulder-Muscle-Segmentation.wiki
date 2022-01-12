@@ -13,6 +13,8 @@
 * collect the predicted niftis from the 5-fold cv and evaluate them against the ground truth
 * obtain mean foreground dice
 * **IF NOT disable_ensembling**
-* models are ensembled by averaging sofmax probabilities
-* **ELSE** : chose the best model based on the mean foreground dice
+* select two models
+* models are ensembled by averaging sofmax probabilities the two selected models
+* **END**
+* chose the best model (ensembled model) based on the mean foreground dice
  
