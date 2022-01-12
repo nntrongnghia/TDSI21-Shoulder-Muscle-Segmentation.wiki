@@ -4,7 +4,7 @@
 3. Plan 2D/3D experiments -> https://github.com/MIC-DKFZ/nnUNet/blob/master/documentation/tutorials/edit_plans_files.md
 4. Preprocess (optional, enable by default)
 
-# Analyze dataset
+## Analyze dataset
 - Get size and spacing
     - image-size (number of voxel per spatial dimension) before and after cropping
     'original_size_of_raw_data':array([180, 384, 384]) ----->  'size_after_cropping':(180, 384, 384).
@@ -61,6 +61,9 @@
 
 
 
-# Preprocess
+## Preprocess
 - TODO 3D and 2D have the same preprocessing `nnunet/experiment_planning/experiment_planner_baseline_3DUNet.py:run_preprocessing`
+-Image resampling : If anisotropic, in-plane with third-order spline else out-of-plane with nearest neighbor
+
+Otherwise, third-order spline
 
