@@ -19,11 +19,14 @@ The different metrics are calculated using a tool coming along the nnUNet framew
     - HD95: Hausdorff Distance 95 percentile [mm]
     - ASSD: Average Symmetric Surface Distance [mm]
 
+## Dice Score
+
 | Model - Class| 1     | 2     | 3     | 4     | 5     |
 |--------------|-------|-------|-------|-------|-------|
 | 3D cascade   | 0.932 | 0.888 | 0.911 | 0.778 | 0.949 |
 | 3D fullres   | 0.942 | 0.911 | 0.922 | 0.779 | 0.961 |
 | 2D           | 0.909 | 0.887 | 0.881 | 0.705 | 0.924 |
+| 2D - RMS prop| 0.906 | 0.881 | 0.878 | 0.711 | 0.919 |
 | TransUNet2D  | 0.909 | 0.882 | 0.879 | 0.692 | 0.921 |
 | TransUNet3D  | 0.932 | 0.893 | 0.912 | 0.774 | 0.946 |
 | Ensemble ... |       |       |       |       |       |
