@@ -62,7 +62,10 @@
 
 
 ## Preprocess
--Image resampling : If anisotropic, in-plane with third-order spline
+-Image resampling : 
+**IF anisotropic :** in-plane with third-order spline and you can chose how to resample the z axis -> (third-order spline or nearest neighbour)
+**ELSE** third-order spline on every axis
 
-Otherwise, third-order spline
-
+-Image spacing :
+**IF anisotropic :** lowest resolution axis tenth percentile, other axes median.
+**ELSE:** target image spacing are median spacing for each axis computed based on spacings found in training cases
