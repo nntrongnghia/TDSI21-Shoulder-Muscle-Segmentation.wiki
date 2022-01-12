@@ -9,7 +9,7 @@
     - image-size (number of voxel per spatial dimension) before and after cropping
     'original_size_of_raw_data':array([180, 384, 384]) ----->  'size_after_cropping':(180, 384, 384).
     So, there is no cropping in our case (TDSI21-ShoulderMuscle)
-    - image spacing (physical size of voxels)
+    - voxel spacing (physical size of voxels)
     'original_spacing':array([0.66666669, 0.6875    , 0.6875    ])
     How can they get this information ?
 
