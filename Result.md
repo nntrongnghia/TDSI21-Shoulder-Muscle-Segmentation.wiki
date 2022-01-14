@@ -5,7 +5,7 @@ Here are the dimensions of our NIfTI images :
 
 | Image dimensions | 384 px  | 384 px  | 180 px  |
 |--------------|-------|-------|-------|
-| Image spacing | 0.6875 mm   |  0.6875 mm    |  0.6875 mm    |
+| Image spacing | 0.6875 mm   |  0.6875 mm    |  0.6667 mm    |
 
 We are working with isotropic voxel dimensions
 
