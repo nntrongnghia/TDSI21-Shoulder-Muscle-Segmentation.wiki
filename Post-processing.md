@@ -1,7 +1,5 @@
 # Post processing
 
-## Post processing
-
 ![Post-processing steps](https://github.com/nntrongnghia/TDSI21-Shoulder-Muscle-Segmentation/blob/master/Images/post-processing_steps.png)
 
 * **FOR EACH IMAGE IN A FOLD**
