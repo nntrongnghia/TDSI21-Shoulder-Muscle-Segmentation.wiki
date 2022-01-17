@@ -2,6 +2,8 @@
 
 ## Post processing
 
+![Post-processing steps](https://github.com/nntrongnghia/TDSI21-Shoulder-Muscle-Segmentation/blob/master/Images/post-processing_steps.png)
+
 * **FOR EACH IMAGE IN A FOLD**
 * Treat all foreground classes as one
 * **IF suppression of all but the largest region improves the average foreground Dice coefficient and does not reduce the Dice coefficient for any of the classes : **
