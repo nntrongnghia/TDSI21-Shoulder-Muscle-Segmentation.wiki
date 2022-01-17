@@ -55,8 +55,8 @@
 | median_patient_size_in_voxels|    array([384, 180, 384]) |
 | current_spacing |    array([0.6875    , 0.66666669, 0.6875    ] |
 | original_spacing | array([0.6875    , 0.66666669, 0.6875    ])|
-| pool_op_kernel_sizes |    [[2, 2, 2], [2, 2, 2], [2, 2, 2], [2, 2, 2], [2, 1, 2]]|
-| conv_kernel_sizes | [[3, 3, 3], [3, 3, 3], [3, 3, 3], [3, 3, 3], [3, 3, 3], [3, 3, 3]]|
+| pool_op_kernel_sizes |    [2, 2, 2], [2, 2, 2], [2, 2, 2], [2, 2, 2], [2, 1, 2]|
+| conv_kernel_sizes | [3, 3, 3], [3, 3, 3], [3, 3, 3], [3, 3, 3], [3, 3, 3], [3, 3, 3]|
 | do_dummy_2D_data_aug |    True |
 
 
